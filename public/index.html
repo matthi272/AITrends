@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Trends Scout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <h1>AI Trends Scout</h1>
+        <p>
+          Lass unsere KI für dich die neuesten Technologie- und Kulturtrends
+          durchsuchen und in einer leicht verständlichen Zusammenfassung
+          präsentieren.
+        </p>
+        <div class="controls">
+          <label class="sr-only" for="search">Trend suchen</label>
+          <input
+            id="search"
+            class="search-input"
+            type="search"
+            placeholder="Suche nach Themen, Branchen oder Schlagwörtern"
+            autocomplete="off"
+          />
+          <label class="sr-only" for="timeframe">Zeitraum</label>
+          <select id="timeframe" class="select">
+            <option value="24h">Letzte 24 Stunden</option>
+            <option value="7d" selected>Letzte 7 Tage</option>
+            <option value="30d">Letzte 30 Tage</option>
+          </select>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="orb orb--one"></div>
+        <div class="orb orb--two"></div>
+        <div class="orb orb--three"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="summary" aria-live="polite">
+        <h2>Kurzzusammenfassung</h2>
+        <p id="summary-text">
+          Wähle einen Zeitraum oder nutze die Suche, um eine KI-generierte
+          Zusammenfassung der wichtigsten Trends zu erhalten.
+        </p>
+        <ul id="summary-points" class="summary__points"></ul>
+      </section>
+
+      <section>
+        <header class="section-header">
+          <h2>Top-Trends</h2>
+          <p class="section-subtitle" id="result-count"></p>
+        </header>
+        <div id="trends" class="trend-grid" role="list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Datenquelle: Kuratierte Tech- und Medienfeeds · Zusammenfassung mit
+        heuristischen KI-Funktionen
+      </p>
+    </footer>
+
+    <template id="trend-card-template">
+      <article class="trend-card" role="listitem">
+        <header>
+          <p class="trend-card__category"></p>
+          <h3 class="trend-card__title"></h3>
+        </header>
+        <p class="trend-card__summary"></p>
+        <ul class="trend-card__highlights"></ul>
+        <footer class="trend-card__footer">
+          <span class="trend-card__date"></span>
+          <a class="trend-card__link" target="_blank" rel="noopener">Mehr erfahren</a>
+        </footer>
+      </article>
+    </template>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
