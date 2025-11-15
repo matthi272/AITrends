@@ -1,0 +1,102 @@
+{
+  "trends": [
+    {
+      "title": "Open-Source-KI-Modelle beschleunigen Unternehmensinnovation",
+      "category": "Künstliche Intelligenz",
+      "summary": "Immer mehr Unternehmen setzen auf offene KI-Modelle, um interne Tools schneller zu entwickeln und Kosten zu reduzieren.",
+      "highlights": [
+        "Neue Frameworks ermöglichen fein abgestimmte Modelle mit geringen Ressourcen",
+        "Führende Tech-Konzerne investieren in Open-Source-Ökosysteme",
+        "KMU nutzen offene Modelle für interne Automatisierung"
+      ],
+      "url": "https://example.com/open-source-ki",
+      "publishedAt": "2023-11-14T08:30:00Z",
+      "trendingScore": 92,
+      "sentimentScore": 78
+    },
+    {
+      "title": "Nachhaltige Batterien aus Recyclingmaterialien erreichen Serienreife",
+      "category": "Green Tech",
+      "summary": "Recycling-Unternehmen liefern die ersten Lithium-Ionen-Batterien aus vollständig wiedergewonnenen Rohstoffen an europäische Autohersteller.",
+      "highlights": [
+        "CO₂-Fußabdruck sinkt laut Studien um bis zu 40%",
+        "Pilotwerke in Skandinavien skalieren Produktion",
+        "Partnerschaften mit Mobilitäts-Start-ups wachsen"
+      ],
+      "url": "https://example.com/recycling-batterien",
+      "publishedAt": "2023-11-13T12:10:00Z",
+      "trendingScore": 88,
+      "sentimentScore": 82
+    },
+    {
+      "title": "Social Commerce wird zum stärksten Umsatztreiber im Onlinehandel",
+      "category": "Digital Business",
+      "summary": "Interaktive Livestreams und KI-Moderatoren steigern die Conversion-Raten im europäischen E-Commerce massiv.",
+      "highlights": [
+        "Shoppable Videos erzielen bis zu 3x mehr Klicks",
+        "Influencer-Kampagnen werden in Echtzeit optimiert",
+        "Neue EU-Regeln schaffen Vertrauen bei Verbrauchern"
+      ],
+      "url": "https://example.com/social-commerce",
+      "publishedAt": "2023-11-15T09:05:00Z",
+      "trendingScore": 96,
+      "sentimentScore": 71
+    },
+    {
+      "title": "Spatial Computing eröffnet neue Wege für Remote-Zusammenarbeit",
+      "category": "Future of Work",
+      "summary": "Mixed-Reality-Plattformen kombinieren virtuelle Arbeitsräume mit KI-gesteuerten Assistenten, um hybride Teams produktiver zu machen.",
+      "highlights": [
+        "Neue Headsets mit natürlicher Hand- und Sprachsteuerung",
+        "Unternehmen berichten von 25% schnelleren Designprozessen",
+        "Investitionen in AR/VR-Start-ups erreichen Rekordniveau"
+      ],
+      "url": "https://example.com/spatial-computing",
+      "publishedAt": "2023-11-11T15:45:00Z",
+      "trendingScore": 85,
+      "sentimentScore": 76
+    },
+    {
+      "title": "Generative KI revolutioniert Musikproduktion mit Echtzeit-Co-Creation",
+      "category": "Media & Entertainment",
+      "summary": "Musikstudios integrieren generative KI-Engines, die in Jam-Sessions harmonische Ergänzungen komponieren.",
+      "highlights": [
+        "Neue Lizenmodelle für KI-generierte Werke entstehen",
+        "Live-Performances mit KI-Begleitung begeistern Publikum",
+        "Musiker nutzen KI für individuelle Klangwelten"
+      ],
+      "url": "https://example.com/generative-music",
+      "publishedAt": "2023-11-10T19:20:00Z",
+      "trendingScore": 81,
+      "sentimentScore": 69
+    },
+    {
+      "title": "Gesundheits-Apps setzen verstärkt auf vertrauenswürdige KI-Coaches",
+      "category": "Health Tech",
+      "summary": "Zertifizierte KI-Assistenten geben individuelle Empfehlungen auf Basis medizinisch geprüfter Leitlinien.",
+      "highlights": [
+        "Krankenkassen übernehmen Kosten für digitale Therapien",
+        "Studien belegen eine höhere Therapietreue",
+        "Datenschutz-by-Design-Konzepte erhöhen Akzeptanz"
+      ],
+      "url": "https://example.com/health-coaches",
+      "publishedAt": "2023-11-12T07:55:00Z",
+      "trendingScore": 83,
+      "sentimentScore": 74
+    },
+    {
+      "title": "Satellitendaten helfen Städten beim Klimamonitoring",
+      "category": "Smart Cities",
+      "summary": "Kommunen nutzen KI-gestützte Auswertungen von Satellitendaten, um Hitzeinseln und Luftverschmutzung schneller zu erkennen.",
+      "highlights": [
+        "Dashboards visualisieren Umweltindikatoren in Echtzeit",
+        "Städte reduzieren Reaktionszeit bei Hitzewellen um 30%",
+        "EU-Förderprogramme unterstützen offene Datenplattformen"
+      ],
+      "url": "https://example.com/satellite-climate",
+      "publishedAt": "2023-11-09T11:25:00Z",
+      "trendingScore": 77,
+      "sentimentScore": 80
+    }
+  ]
+}
